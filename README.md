@@ -1,6 +1,7 @@
 # Hi, I'm Alex
 
-Computer Science major (Mathematics minor) at **Penn State**, graduating May 2028. I build full-stack apps, ML pipelines, and multi-agent LLM systems. Looking for **Summer 2027 SWE/ML internships**.
+Computer Science major (Mathematics minor) at **Penn State**, graduating May 2028. I build full-stack apps, ML pipelines, and multi-agent LLM systems. 
+Im super excited to announce I will be working at **Waymo** this summer as a **SWE Intern**
 
 - **Previously:** Software Engineering & ML Intern at **Flex** (Summer 2026). Built a LightGBM model forecasting board build times on 1M+ records, plus real-time C#/ASP.NET dashboards for the process engineering team.
 - **CoFounder, Nori Power:** built all the software for a 5-person renewable-energy startup turning sargassum seaweed into energy.
