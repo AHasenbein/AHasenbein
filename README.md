@@ -8,7 +8,7 @@ CS major, Math minor at Penn State, graduating May 2028. I build complex softwar
 
 ## Research
 
-- **[Bayesian vs. random hyperparameter search](https://github.com/AHasenbein/Quadratic-Equation-Predictor-V2)**: a 1,800-network PyTorch study. Bayesian search's typical trial had 91.7% lower validation error (p = 0.002), but its best networks were no better on fresh data (p = 0.63). Honors research supervised by Dr. Ziyun Huang (Spring 2025), independently re-run and extended in late 2026. Fully seeded and reproducible.
+- **[Bayesian vs. random hyperparameter search](https://github.com/AHasenbein/Quadratic-Equation-Predictor-V2)**: a 1,800-network PyTorch study. Bayesian search's typical trial had 91.7% lower validation error (p = 0.002), but no statistically significant difference was detected in final test performance on fresh data (p = 0.63). Honors research supervised by Dr. Ziyun Huang (Spring 2025), independently re-run and extended in late 2026. Fully seeded and reproducible.
 - **[TrueSearch](https://github.com/AHasenbein/TrueSearch)**: LLM pipeline that extracts source-cited metrics from scientific papers into schema-validated JSON, with a human review UI.
 
 ## Engineering
