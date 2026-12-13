@@ -17,7 +17,3 @@ CS major, Math minor at Penn State, graduating May 2028. I build complex softwar
 - **Lepus Analytics** ([lepusanalytics.com](https://lepusanalytics.com)): founder. Live real estate underwriting platform with custom valuation models, serving an investment client.
 - **[MiamiTix](https://github.com/AHasenbein/MiamiTix)** ([tixmiami.com](https://tixmiami.com)): live ticket marketplace. TypeScript monorepo with a layered Express API, OAuth and MongoDB.
 - **[SwipeHire](https://github.com/AHasenbein/JobSwipe)**: NexHacks 2026, team of 4. I built the frontend and data layer for an LLM candidate-screening app.
-
-## Skills
-
-Python, TypeScript, C#, Java, SQL · PyTorch, scikit-learn, LightGBM, Optuna · React, Next.js, Node.js, Express, ASP.NET · MongoDB, SQL Server, Docker, AWS
