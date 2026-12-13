@@ -2,7 +2,7 @@
 
 **Incoming Software Engineering Intern at Waymo** (Commercialization, Summer 2027). Previously Software Engineering and ML Intern at **Flex**.
 
-Computer Science major, Mathematics minor at Penn State University Park, graduating May 2028. I build complex software systems and run machine learning experiments, with a focus on neural network optimization and LLM systems.
+Computer Science major, Mathematics minor at Penn State University Park, graduating May 2028. I build complex software systems and run machine learning experiments, with a focus on neural network optimization and LLM research.
 
 [alexhasenbein.com](https://alexhasenbein.com) · [Research](https://research.alexhasenbein.com) · [LinkedIn](https://www.linkedin.com/in/alexhasenbein)
 
@@ -21,17 +21,17 @@ Penn State honors research supervised by Dr. Ziyun Huang (Spring 2025). In Novem
 - Across 1,800 trained networks (10 paired seeds × 2 methods × 90 trials), Bayesian search's median trial had 91.7% lower validation MSE than random search's, and was lower on all 10 seeds (Wilcoxon signed-rank, p = 0.002).
 - Retraining each search's best configuration from new initializations and testing on 9,999 fresh equations showed no detectable difference between the methods (p = 0.63). Bayesian search wasted far fewer trials but did not find a more accurate final model.
 - A data ablation requiring |a| ≥ 0.5 (roots scale as 1/a) raised a fixed 2×32 network from R² 0.48 to 0.95 with no model change.
-- Every search, dataset and initialization is seeded. With the pinned versions, a re-run reproduces the stored validation losses exactly, and a scripted check confirms it.
+- Every search, dataset and initialization is seeded. With the library versions listed in the repo, a re-run reproduces the stored validation losses exactly, and a scripted check confirms it.
 
 **[TrueSearch](https://github.com/AHasenbein/TrueSearch)** · TypeScript, React, MongoDB, Gemini, GROBID, Docker
 
-LLM literature-mining pipeline built to pull quantitative evidence from the sargassum pyrolysis literature for Nori Power. It ingests papers from Semantic Scholar and Crossref, web sources and PDFs (GROBID), and extracts metrics into schema-validated JSON with a verbatim source snippet and confidence score for each value. Every extraction goes through a human review queue before it is trusted. Search runs are staged (query expansion, discovery, extraction, unit normalization, confidence-weighted aggregation) and stream progress over server-sent events.
+LLM literature-mining pipeline built to pull quantitative evidence from the sargassum pyrolysis literature for Nori Power. It ingests papers from Semantic Scholar and Crossref, web sources and PDFs (GROBID), and extracts metrics into schema-validated JSON with a model-quoted source snippet and confidence score for each value, so every number can be traced to the sentence it came from. Extractions can be approved, edited or rejected in a review UI. Search runs are staged (query expansion, discovery, extraction, unit normalization, confidence-weighted aggregation) and stream progress over server-sent events.
 
 ## Selected Engineering Projects
 
 **[DevCord](https://github.com/AHasenbein/Devcord-Multi-Agent)** · 1st Place, AI Agents & LLMs, Behrend Hackathon · Built solo · TypeScript, Discord.js, OpenRouter, Whisper
 
-Multi-agent orchestration inside Discord. Manager, Lead SWE and QA agents each run as their own bot with scoped roles, and a validated manifest assigns models per agent so LLMs can be swapped without touching orchestration logic. The Manager decomposes a project into task threads, the Dev agent runs multi-pass code generation into a sandboxed workspace with an allowlisted command runner, and runs persist with pause, resume and cancel. Voice Q&A in Discord calls uses local Whisper speech-to-text and TTS. [Demo](https://www.youtube.com/watch?v=mAAqsrhs_VM)
+Multi-agent orchestration inside Discord. Manager, Lead SWE and QA agents each run as their own bot with scoped roles, and a validated manifest assigns models per agent so LLMs can be swapped without touching orchestration logic. The Manager decomposes a project into task threads, the Dev agent runs multi-pass code generation into a path-confined workspace with an allowlisted command runner, and runs persist with pause, resume and cancel. Voice Q&A in Discord calls uses local Whisper speech-to-text and TTS. [Demo](https://www.youtube.com/watch?v=mAAqsrhs_VM)
 
 **Lepus Analytics** · [lepusanalytics.com](https://lepusanalytics.com) (source private) · Founder, live product serving a real estate investment client · JavaScript, React, Node.js, MongoDB
 
